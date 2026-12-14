@@ -1,0 +1,30 @@
+using Microsoft.EntityFrameworkCore.Infrastructure;
+using Microsoft.EntityFrameworkCore.Migrations;
+using Oqtane.Databases.Interfaces;
+using Oqtane.Migrations;
+using Mihcelle.Module.Hwavmvid.Migrations.EntityBuilders;
+using Mihcelle.Module.Hwavmvid.Repository;
+
+namespace Mihcelle.Module.Hwavmvid.Migrations
+{
+    [DbContext(typeof(HwavmvidContext))]
+    [Migration("Mihcelle.Module.Hwavmvid.01.00.00.00")]
+    public class InitializeModule : MultiDatabaseMigration
+    {
+        public InitializeModule(IDatabase database) : base(database)
+        {
+        }
+
+        protected override void Up(MigrationBuilder migrationBuilder)
+        {
+            var entityBuilder = new HwavmvidEntityBuilder(migrationBuilder, ActiveDatabase);
+            entityBuilder.Create();
+        }
+
+        protected override void Down(MigrationBuilder migrationBuilder)
+        {
+            var entityBuilder = new HwavmvidEntityBuilder(migrationBuilder, ActiveDatabase);
+            entityBuilder.Drop();
+        }
+    }
+}

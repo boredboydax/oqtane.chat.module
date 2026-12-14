@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="..\oqtane.framework\Oqtane.Server\Oqtane.Server.csproj" DefaultStartup="true" />
+  <Project Path="Client\Mihcelle.Module.Hwavmvid.Client.csproj" />
+  <Project Path="Server\Mihcelle.Module.Hwavmvid.Server.csproj" />
+  <Project Path="Shared\Mihcelle.Module.Hwavmvid.Shared.csproj" />
+  <Project Path="Package\Mihcelle.Module.Hwavmvid.Package.csproj" />
+</Solution>
