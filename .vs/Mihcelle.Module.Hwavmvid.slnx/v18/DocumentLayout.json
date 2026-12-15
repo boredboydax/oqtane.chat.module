@@ -3,7 +3,64 @@
   "WorkspaceRootPath": "C:\\Users\\bored\\Desktop\\oqtane.chat.module\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E2A10D2E-EE84-57D7-0CA0-3512058EA048}|..\\oqtane.framework\\Oqtane.Server\\Oqtane.Server.csproj|c:\\users\\bored\\desktop\\oqtane.framework\\oqtane.server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{E1ABA156-CAB9-EA9A-ABBE-9BE1929A10AC}|Shared\\Mihcelle.Module.Hwavmvid.Shared.csproj|c:\\users\\bored\\desktop\\oqtane.chat.module\\shared\\models\\chatmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1ABA156-CAB9-EA9A-ABBE-9BE1929A10AC}|Shared\\Mihcelle.Module.Hwavmvid.Shared.csproj|solutionrelative:shared\\models\\chatmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1ABA156-CAB9-EA9A-ABBE-9BE1929A10AC}|Shared\\Mihcelle.Module.Hwavmvid.Shared.csproj|c:\\users\\bored\\desktop\\oqtane.chat.module\\shared\\models\\chatconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1ABA156-CAB9-EA9A-ABBE-9BE1929A10AC}|Shared\\Mihcelle.Module.Hwavmvid.Shared.csproj|solutionrelative:shared\\models\\chatconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1ABA156-CAB9-EA9A-ABBE-9BE1929A10AC}|Shared\\Mihcelle.Module.Hwavmvid.Shared.csproj|c:\\users\\bored\\desktop\\oqtane.chat.module\\shared\\models\\chatbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1ABA156-CAB9-EA9A-ABBE-9BE1929A10AC}|Shared\\Mihcelle.Module.Hwavmvid.Shared.csproj|solutionrelative:shared\\models\\chatbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1ABA156-CAB9-EA9A-ABBE-9BE1929A10AC}|Shared\\Mihcelle.Module.Hwavmvid.Shared.csproj|c:\\users\\bored\\desktop\\oqtane.chat.module\\shared\\models\\chatuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1ABA156-CAB9-EA9A-ABBE-9BE1929A10AC}|Shared\\Mihcelle.Module.Hwavmvid.Shared.csproj|solutionrelative:shared\\models\\chatuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1ABA156-CAB9-EA9A-ABBE-9BE1929A10AC}|Shared\\Mihcelle.Module.Hwavmvid.Shared.csproj|c:\\users\\bored\\desktop\\oqtane.chat.module\\shared\\models\\chatroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1ABA156-CAB9-EA9A-ABBE-9BE1929A10AC}|Shared\\Mihcelle.Module.Hwavmvid.Shared.csproj|solutionrelative:shared\\models\\chatroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1ABA156-CAB9-EA9A-ABBE-9BE1929A10AC}|Shared\\Mihcelle.Module.Hwavmvid.Shared.csproj|c:\\users\\bored\\desktop\\oqtane.chat.module\\shared\\models\\ichatbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1ABA156-CAB9-EA9A-ABBE-9BE1929A10AC}|Shared\\Mihcelle.Module.Hwavmvid.Shared.csproj|solutionrelative:shared\\models\\ichatbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1ABA156-CAB9-EA9A-ABBE-9BE1929A10AC}|Shared\\Mihcelle.Module.Hwavmvid.Shared.csproj|c:\\users\\bored\\desktop\\oqtane.chat.module\\shared\\models\\iauditable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1ABA156-CAB9-EA9A-ABBE-9BE1929A10AC}|Shared\\Mihcelle.Module.Hwavmvid.Shared.csproj|solutionrelative:shared\\models\\iauditable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1ABA156-CAB9-EA9A-ABBE-9BE1929A10AC}|Shared\\Mihcelle.Module.Hwavmvid.Shared.csproj|c:\\users\\bored\\desktop\\oqtane.chat.module\\shared\\models\\hwavmvid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1ABA156-CAB9-EA9A-ABBE-9BE1929A10AC}|Shared\\Mihcelle.Module.Hwavmvid.Shared.csproj|solutionrelative:shared\\models\\hwavmvid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56CE1CED-C551-5341-1B53-D73324A3AB02}|Server\\Mihcelle.Module.Hwavmvid.Server.csproj|c:\\users\\bored\\desktop\\oqtane.chat.module\\server\\startup\\serverstartup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56CE1CED-C551-5341-1B53-D73324A3AB02}|Server\\Mihcelle.Module.Hwavmvid.Server.csproj|solutionrelative:server\\startup\\serverstartup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56CE1CED-C551-5341-1B53-D73324A3AB02}|Server\\Mihcelle.Module.Hwavmvid.Server.csproj|c:\\users\\bored\\desktop\\oqtane.chat.module\\server\\mihcelle.module.hwavmvid.server.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{56CE1CED-C551-5341-1B53-D73324A3AB02}|Server\\Mihcelle.Module.Hwavmvid.Server.csproj|solutionrelative:server\\mihcelle.module.hwavmvid.server.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56CE1CED-C551-5341-1B53-D73324A3AB02}|Server\\Mihcelle.Module.Hwavmvid.Server.csproj|c:\\users\\bored\\desktop\\oqtane.chat.module\\server\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56CE1CED-C551-5341-1B53-D73324A3AB02}|Server\\Mihcelle.Module.Hwavmvid.Server.csproj|solutionrelative:server\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56CE1CED-C551-5341-1B53-D73324A3AB02}|Server\\Mihcelle.Module.Hwavmvid.Server.csproj|c:\\users\\bored\\desktop\\oqtane.chat.module\\server\\manager\\hwavmvidmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56CE1CED-C551-5341-1B53-D73324A3AB02}|Server\\Mihcelle.Module.Hwavmvid.Server.csproj|solutionrelative:server\\manager\\hwavmvidmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56CE1CED-C551-5341-1B53-D73324A3AB02}|Server\\Mihcelle.Module.Hwavmvid.Server.csproj|c:\\users\\bored\\desktop\\oqtane.chat.module\\server\\services\\hwavmvidservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56CE1CED-C551-5341-1B53-D73324A3AB02}|Server\\Mihcelle.Module.Hwavmvid.Server.csproj|solutionrelative:server\\services\\hwavmvidservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56CE1CED-C551-5341-1B53-D73324A3AB02}|Server\\Mihcelle.Module.Hwavmvid.Server.csproj|c:\\users\\bored\\desktop\\oqtane.chat.module\\server\\migrations\\entitybuilders\\hwavmvidentitybuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56CE1CED-C551-5341-1B53-D73324A3AB02}|Server\\Mihcelle.Module.Hwavmvid.Server.csproj|solutionrelative:server\\migrations\\entitybuilders\\hwavmvidentitybuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56CE1CED-C551-5341-1B53-D73324A3AB02}|Server\\Mihcelle.Module.Hwavmvid.Server.csproj|c:\\users\\bored\\desktop\\oqtane.chat.module\\server\\migrations\\01000000_initializemodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56CE1CED-C551-5341-1B53-D73324A3AB02}|Server\\Mihcelle.Module.Hwavmvid.Server.csproj|solutionrelative:server\\migrations\\01000000_initializemodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -13,23 +70,219 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 3,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ChatBase.cs",
+              "DocumentMoniker": "C:\\Users\\bored\\Desktop\\oqtane.chat.module\\Shared\\Models\\ChatBase.cs",
+              "RelativeDocumentMoniker": "Shared\\Models\\ChatBase.cs",
+              "ToolTip": "C:\\Users\\bored\\Desktop\\oqtane.chat.module\\Shared\\Models\\ChatBase.cs",
+              "RelativeToolTip": "Shared\\Models\\ChatBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T15:52:45.067Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ChatConnection.cs",
+              "DocumentMoniker": "C:\\Users\\bored\\Desktop\\oqtane.chat.module\\Shared\\Models\\ChatConnection.cs",
+              "RelativeDocumentMoniker": "Shared\\Models\\ChatConnection.cs",
+              "ToolTip": "C:\\Users\\bored\\Desktop\\oqtane.chat.module\\Shared\\Models\\ChatConnection.cs",
+              "RelativeToolTip": "Shared\\Models\\ChatConnection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T15:51:02.228Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ChatUser.cs",
+              "DocumentMoniker": "C:\\Users\\bored\\Desktop\\oqtane.chat.module\\Shared\\Models\\ChatUser.cs",
+              "RelativeDocumentMoniker": "Shared\\Models\\ChatUser.cs",
+              "ToolTip": "C:\\Users\\bored\\Desktop\\oqtane.chat.module\\Shared\\Models\\ChatUser.cs",
+              "RelativeToolTip": "Shared\\Models\\ChatUser.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T15:51:56.06Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChatMessage.cs",
+              "DocumentMoniker": "C:\\Users\\bored\\Desktop\\oqtane.chat.module\\Shared\\Models\\ChatMessage.cs",
+              "RelativeDocumentMoniker": "Shared\\Models\\ChatMessage.cs",
+              "ToolTip": "C:\\Users\\bored\\Desktop\\oqtane.chat.module\\Shared\\Models\\ChatMessage.cs",
+              "RelativeToolTip": "Shared\\Models\\ChatMessage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T15:51:44.541Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ChatRoom.cs",
+              "DocumentMoniker": "C:\\Users\\bored\\Desktop\\oqtane.chat.module\\Shared\\Models\\ChatRoom.cs",
+              "RelativeDocumentMoniker": "Shared\\Models\\ChatRoom.cs",
+              "ToolTip": "C:\\Users\\bored\\Desktop\\oqtane.chat.module\\Shared\\Models\\ChatRoom.cs",
+              "RelativeToolTip": "Shared\\Models\\ChatRoom.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T15:52:17.035Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IChatBase.cs",
+              "DocumentMoniker": "C:\\Users\\bored\\Desktop\\oqtane.chat.module\\Shared\\Models\\IChatBase.cs",
+              "RelativeDocumentMoniker": "Shared\\Models\\IChatBase.cs",
+              "ToolTip": "C:\\Users\\bored\\Desktop\\oqtane.chat.module\\Shared\\Models\\IChatBase.cs",
+              "RelativeToolTip": "Shared\\Models\\IChatBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T15:53:32.791Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IAuditable.cs",
+              "DocumentMoniker": "C:\\Users\\bored\\Desktop\\oqtane.chat.module\\Shared\\Models\\IAuditable.cs",
+              "RelativeDocumentMoniker": "Shared\\Models\\IAuditable.cs",
+              "ToolTip": "C:\\Users\\bored\\Desktop\\oqtane.chat.module\\Shared\\Models\\IAuditable.cs",
+              "RelativeToolTip": "Shared\\Models\\IAuditable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T15:56:07.572Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Hwavmvid.cs",
+              "DocumentMoniker": "C:\\Users\\bored\\Desktop\\oqtane.chat.module\\Shared\\Models\\Hwavmvid.cs",
+              "RelativeDocumentMoniker": "Shared\\Models\\Hwavmvid.cs",
+              "ToolTip": "C:\\Users\\bored\\Desktop\\oqtane.chat.module\\Shared\\Models\\Hwavmvid.cs",
+              "RelativeToolTip": "Shared\\Models\\Hwavmvid.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T15:56:17.619Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\bored\\Desktop\\oqtane.framework\\Oqtane.Server\\appsettings.json",
-              "RelativeDocumentMoniker": "..\\oqtane.framework\\Oqtane.Server\\appsettings.json",
-              "ToolTip": "C:\\Users\\bored\\Desktop\\oqtane.framework\\Oqtane.Server\\appsettings.json",
-              "RelativeToolTip": "..\\oqtane.framework\\Oqtane.Server\\appsettings.json",
+              "DocumentIndex": 9,
+              "Title": "Mihcelle.Module.Hwavmvid.Server",
+              "DocumentMoniker": "C:\\Users\\bored\\Desktop\\oqtane.chat.module\\Server\\Mihcelle.Module.Hwavmvid.Server.csproj",
+              "RelativeDocumentMoniker": "Server\\Mihcelle.Module.Hwavmvid.Server.csproj",
+              "ToolTip": "C:\\Users\\bored\\Desktop\\oqtane.chat.module\\Server\\Mihcelle.Module.Hwavmvid.Server.csproj",
+              "RelativeToolTip": "Server\\Mihcelle.Module.Hwavmvid.Server.csproj",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-15T15:36:22.077Z",
+              "EditorCaption": "",
+              "OwnerCaption": "Mihcelle.Module.Hwavmvid.Server"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HwavmvidManager.cs",
+              "DocumentMoniker": "C:\\Users\\bored\\Desktop\\oqtane.chat.module\\Server\\Manager\\HwavmvidManager.cs",
+              "RelativeDocumentMoniker": "Server\\Manager\\HwavmvidManager.cs",
+              "ToolTip": "C:\\Users\\bored\\Desktop\\oqtane.chat.module\\Server\\Manager\\HwavmvidManager.cs",
+              "RelativeToolTip": "Server\\Manager\\HwavmvidManager.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T18:58:30.369Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ServerStartup.cs",
+              "DocumentMoniker": "C:\\Users\\bored\\Desktop\\oqtane.chat.module\\Server\\Startup\\ServerStartup.cs",
+              "RelativeDocumentMoniker": "Server\\Startup\\ServerStartup.cs",
+              "ToolTip": "C:\\Users\\bored\\Desktop\\oqtane.chat.module\\Server\\Startup\\ServerStartup.cs",
+              "RelativeToolTip": "Server\\Startup\\ServerStartup.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAA0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T15:19:01.563Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ChatHub.cs",
+              "DocumentMoniker": "C:\\Users\\bored\\Desktop\\oqtane.chat.module\\Server\\Hubs\\ChatHub.cs",
+              "RelativeDocumentMoniker": "Server\\Hubs\\ChatHub.cs",
+              "ToolTip": "C:\\Users\\bored\\Desktop\\oqtane.chat.module\\Server\\Hubs\\ChatHub.cs",
+              "RelativeToolTip": "Server\\Hubs\\ChatHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T15:28:10.043Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HwavmvidService.cs",
+              "DocumentMoniker": "C:\\Users\\bored\\Desktop\\oqtane.chat.module\\Server\\Services\\HwavmvidService.cs",
+              "RelativeDocumentMoniker": "Server\\Services\\HwavmvidService.cs",
+              "ToolTip": "C:\\Users\\bored\\Desktop\\oqtane.chat.module\\Server\\Services\\HwavmvidService.cs",
+              "RelativeToolTip": "Server\\Services\\HwavmvidService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-12-14T18:47:17.581Z",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T15:22:43.592Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "HwavmvidEntityBuilder.cs",
+              "DocumentMoniker": "C:\\Users\\bored\\Desktop\\oqtane.chat.module\\Server\\Migrations\\EntityBuilders\\HwavmvidEntityBuilder.cs",
+              "RelativeDocumentMoniker": "Server\\Migrations\\EntityBuilders\\HwavmvidEntityBuilder.cs",
+              "ToolTip": "C:\\Users\\bored\\Desktop\\oqtane.chat.module\\Server\\Migrations\\EntityBuilders\\HwavmvidEntityBuilder.cs",
+              "RelativeToolTip": "Server\\Migrations\\EntityBuilders\\HwavmvidEntityBuilder.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA5wBcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T15:16:47.207Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "01000000_InitializeModule.cs",
+              "DocumentMoniker": "C:\\Users\\bored\\Desktop\\oqtane.chat.module\\Server\\Migrations\\01000000_InitializeModule.cs",
+              "RelativeDocumentMoniker": "Server\\Migrations\\01000000_InitializeModule.cs",
+              "ToolTip": "C:\\Users\\bored\\Desktop\\oqtane.chat.module\\Server\\Migrations\\01000000_InitializeModule.cs",
+              "RelativeToolTip": "Server\\Migrations\\01000000_InitializeModule.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T18:58:54.401Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             }
