@@ -4,6 +4,7 @@ using Oqtane.Databases.Interfaces;
 using Oqtane.Migrations;
 using Mihcelle.Module.Hwavmvid.Migrations.EntityBuilders;
 using Mihcelle.Module.Hwavmvid.Repository;
+using System;
 
 namespace Mihcelle.Module.Hwavmvid.Migrations
 {
@@ -23,6 +24,11 @@ namespace Mihcelle.Module.Hwavmvid.Migrations
 
         protected override void Down(MigrationBuilder migrationBuilder)
         {
+            migrationBuilder.DropColumn("ChatMessage", "ChatMessage");
+            migrationBuilder.DropColumn("ChatConnection", "ChatConnection");
+            migrationBuilder.DropColumn("ChatRoom", "ChatRoom");
+            migrationBuilder.DropColumn("ChatUser", "ChatUser");
+
             var entityBuilder = new HwavmvidEntityBuilder(migrationBuilder, ActiveDatabase);
             entityBuilder.Drop();
         }
