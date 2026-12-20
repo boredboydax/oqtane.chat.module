@@ -13,11 +13,13 @@ namespace Mihcelle.Module.Hwavmvid.Server.Migrations.EntityBuilders
     {
         private const string _entityTableName = "ChatConnection";
         private readonly PrimaryKey<ChatConnectionEntityBuilder> _primaryKey = new("PK_ChatConnection", x => x.Id);
+        private readonly ForeignKey<ChatConnectionEntityBuilder> _foreignKey = new("FK_ModuleId", x => x.ChatUserId, "ChatUser", "Id", ReferentialAction.Cascade);
 
         public ChatConnectionEntityBuilder(MigrationBuilder migrationBuilder, IDatabase database) : base(migrationBuilder, database)
         {
             EntityTableName = _entityTableName;
             PrimaryKey = _primaryKey;
+            ForeignKeys.Add(_foreignKey);
         }
 
         protected override ChatConnectionEntityBuilder BuildTable(ColumnsBuilder table)

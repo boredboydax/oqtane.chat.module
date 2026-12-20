@@ -9,7 +9,7 @@ namespace Mihcelle.Module.Hwavmvid.Models
 
         public int RoomId { get; set; }
         public int UserId { get; set; }
-        public string Content { get; set; }
+        public string Description { get; set; }
         public string Type { get; set; }
 
         public string DeletedBy { get; set; }
