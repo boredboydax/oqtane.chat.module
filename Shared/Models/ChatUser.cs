@@ -10,6 +10,7 @@ namespace Mihcelle.Module.Hwavmvid.Models
     {
 
         public string FrameworkUserId { get; set; }
+        public int RoomId { get; set; }
         public string DisplayName { get; set; }
         public string UserType { get; set; }
 
@@ -18,7 +19,9 @@ namespace Mihcelle.Module.Hwavmvid.Models
         public string ModifiedBy { get; set; }
         public DateTime ModifiedOn { get; set; }
 
-        [NotMapped] public virtual IList<ChatConnection> Connections { get; set; }
 
+        [NotMapped] public virtual ChatRoom Room { get; set; }
+        [NotMapped] public virtual List<ChatConnection> Connections { get; set; }
+        [NotMapped] public virtual List<ChatMessage> Messages { get; set; }
     }
 }

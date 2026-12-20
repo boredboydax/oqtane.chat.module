@@ -7,8 +7,8 @@ namespace Mihcelle.Module.Hwavmvid.Models
     public class ChatMessage : ChatBase
     {
 
-        public int ChatRoomId { get; set; }
-        public int ChatUserId { get; set; }
+        public int RoomId { get; set; }
+        public int UserId { get; set; }
         public string Content { get; set; }
         public string Type { get; set; }
 
