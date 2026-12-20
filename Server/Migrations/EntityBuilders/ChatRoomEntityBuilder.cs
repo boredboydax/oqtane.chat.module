@@ -25,7 +25,7 @@ namespace Mihcelle.Module.Hwavmvid.Server.Migrations.EntityBuilders
             Id = AddAutoIncrementColumn(table, "Id");
             ModuleId = AddIntegerColumn(table, "ModuleId", true);
             Title = AddStringColumn(table, "Title", 256);
-            Content = AddStringColumn(table, "Content", 50);
+            Description = AddStringColumn(table, "Description", 500);
             BackgroundColor = AddStringColumn(table, "BackgroundColor", 256);
             ImageUrl = AddIntegerColumn(table, "ImageUrl", true);
             Type = AddDateTimeColumn(table, "Type", true);
@@ -41,7 +41,7 @@ namespace Mihcelle.Module.Hwavmvid.Server.Migrations.EntityBuilders
         public OperationBuilder<AddColumnOperation> Id { get; private set; }
         public OperationBuilder<AddColumnOperation> ModuleId { get; private set; }
         public OperationBuilder<AddColumnOperation> Title { get; private set; }
-        public OperationBuilder<AddColumnOperation> Content { get; private set; }
+        public OperationBuilder<AddColumnOperation> Description { get; private set; }
         public OperationBuilder<AddColumnOperation> BackgroundColor { get; private set; }
         public OperationBuilder<AddColumnOperation> ImageUrl { get; private set; }
         public OperationBuilder<AddColumnOperation> Type { get; private set; }

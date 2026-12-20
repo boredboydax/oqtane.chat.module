@@ -10,7 +10,7 @@ namespace Mihcelle.Module.Hwavmvid.Models
 
         public int ModuleId { get; set; }
         public string Title { get; set; }
-        public string Content { get; set; }
+        public string Description { get; set; }
         public string BackgroundColor { get; set; }
         public string ImageUrl { get; set; }
         public string SnapshotUrl { get; set; }
