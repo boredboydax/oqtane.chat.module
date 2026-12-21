@@ -6,6 +6,7 @@ using Oqtane.Databases.Interfaces;
 using Oqtane.Interfaces;
 using Oqtane.Migrations;
 using Oqtane.Migrations.EntityBuilders;
+using System.Net;
 
 namespace Mihcelle.Module.Hwavmvid.Server.Migrations.EntityBuilders
 {
@@ -13,7 +14,7 @@ namespace Mihcelle.Module.Hwavmvid.Server.Migrations.EntityBuilders
     {
         private const string _entityTableName = "ChatConnection";
         private readonly PrimaryKey<ChatConnectionEntityBuilder> _primaryKey = new("PK_ChatConnection", x => x.Id);
-        private readonly ForeignKey<ChatConnectionEntityBuilder> _foreignKey = new("FK_ModuleId", x => x.ChatUserId, "ChatUser", "Id", ReferentialAction.Cascade);
+        private readonly ForeignKey<ChatConnectionEntityBuilder> _foreignKey = new("FK_ChatUserId", x => x.ChatUserId, "ChatUser", "Id", ReferentialAction.Cascade);
 
         public ChatConnectionEntityBuilder(MigrationBuilder migrationBuilder, IDatabase database) : base(migrationBuilder, database)
         {
@@ -28,7 +29,8 @@ namespace Mihcelle.Module.Hwavmvid.Server.Migrations.EntityBuilders
             ChatUserId = AddIntegerColumn(table, "ChatUserId", true);
             ConnectionId = AddStringColumn(table, "ConnectionId", 256);
             UserAgent = AddStringColumn(table, "UserAgent", 256);
-            Status = AddStringColumn(table, "Status", 500);
+            IpAddress = AddStringColumn(table, "IpAddress", 256);
+            Status = AddStringColumn(table, "Status", 256);
 
             AddAuditableColumns(table);
             AddDeletableColumns(table);

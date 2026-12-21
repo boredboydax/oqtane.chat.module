@@ -1,23 +1,20 @@
-﻿using System.Collections.Generic;
-using System.ComponentModel.DataAnnotations.Schema;
+﻿using Oqtane.Models;
 using System;
-using Oqtane.Models;
+using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
 
 namespace Mihcelle.Module.Hwavmvid.Models
 {
 
-    public class ChatUser : User, IAuditable
+    public class ChatUser : User, IAuditable, IDeletable
     {
 
-        public string FrameworkUserId { get; set; }
+        public int Id { get; set; }
+        public int FrameworkUserId { get; set; }
         public int RoomId { get; set; }
-        public string DisplayName { get; set; }
+        public string FrameworkUsername { get; set; }
         public string UserType { get; set; }
-
-        public string CreatedBy { get; set; }
-        public DateTime CreatedOn { get; set; }
-        public string ModifiedBy { get; set; }
-        public DateTime ModifiedOn { get; set; }
 
 
         [NotMapped] public virtual ChatRoom Room { get; set; }

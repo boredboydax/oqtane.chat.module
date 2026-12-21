@@ -1,10 +1,11 @@
-﻿using System;
+﻿using Oqtane.Models;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations.Schema;
 
 namespace Mihcelle.Module.Hwavmvid.Models
 {
-    public class ChatMessage : ChatBase
+    public class ChatMessage : ChatBase, IAuditable, IDeletable
     {
 
         public int RoomId { get; set; }

@@ -1,9 +1,11 @@
 using Microsoft.EntityFrameworkCore.Infrastructure;
 using Microsoft.EntityFrameworkCore.Migrations;
-using Oqtane.Databases.Interfaces;
-using Oqtane.Migrations;
 using Mihcelle.Module.Hwavmvid.Migrations.EntityBuilders;
 using Mihcelle.Module.Hwavmvid.Repository;
+using Mihcelle.Module.Hwavmvid.Server.Migrations.EntityBuilders;
+using Oqtane.Databases.Interfaces;
+using Oqtane.Migrations;
+using Oqtane.Migrations.EntityBuilders;
 using System;
 
 namespace Mihcelle.Module.Hwavmvid.Migrations
@@ -20,14 +22,23 @@ namespace Mihcelle.Module.Hwavmvid.Migrations
         {
             var entityBuilder = new HwavmvidEntityBuilder(migrationBuilder, ActiveDatabase);
             entityBuilder.Create();
+
+            var chatuserBuilder = new ChatUserEntityBuilder(migrationBuilder, ActiveDatabase);
+            chatuserBuilder.Create();
+            /*
+            var chatroomBuilder = new ChatRoomEntityBuilder(migrationBuilder, ActiveDatabase);
+            chatroomBuilder.Create();
+
+            var chatconnectionBuilder = new ChatConnectionEntityBuilder(migrationBuilder, ActiveDatabase);
+            chatconnectionBuilder.Create();
+            
+            var chatmessageBuilder = new ChatMessageEntityBuilder(migrationBuilder, ActiveDatabase);
+            chatmessageBuilder.Create();
+            */
         }
 
         protected override void Down(MigrationBuilder migrationBuilder)
         {
-            migrationBuilder.DropColumn("ChatMessage", "ChatMessage");
-            migrationBuilder.DropColumn("ChatConnection", "ChatConnection");
-            migrationBuilder.DropColumn("ChatRoom", "ChatRoom");
-            migrationBuilder.DropColumn("ChatUser", "ChatUser");
 
             var entityBuilder = new HwavmvidEntityBuilder(migrationBuilder, ActiveDatabase);
             entityBuilder.Drop();

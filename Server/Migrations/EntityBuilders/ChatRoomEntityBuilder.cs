@@ -27,7 +27,7 @@ namespace Mihcelle.Module.Hwavmvid.Server.Migrations.EntityBuilders
             Id = AddAutoIncrementColumn(table, "Id");
             ModuleId = AddIntegerColumn(table, "ModuleId", true);
             Title = AddStringColumn(table, "Title", 256);
-            Description = AddStringColumn(table, "Description", 500);
+            Description = AddStringColumn(table, "Description", 256);
             BackgroundColor = AddStringColumn(table, "BackgroundColor", 256);
             ImageUrl = AddIntegerColumn(table, "ImageUrl", true);
             Type = AddDateTimeColumn(table, "Type", true);

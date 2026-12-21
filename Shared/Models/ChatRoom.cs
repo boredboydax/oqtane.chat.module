@@ -5,7 +5,7 @@ using System.ComponentModel.DataAnnotations.Schema;
 
 namespace Mihcelle.Module.Hwavmvid.Models
 {
-    public class ChatRoom : ChatBase, IDeletable
+    public class ChatRoom : ChatBase, IAuditable, IDeletable
     {
 
         public int ModuleId { get; set; }
