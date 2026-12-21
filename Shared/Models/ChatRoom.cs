@@ -18,9 +18,6 @@ namespace Mihcelle.Module.Hwavmvid.Models
         public string Status { get; set; }
         public string CreatorId { get; set; }
 
-        public string DeletedBy { get; set; }
-        public DateTime? DeletedOn { get; set; }
-        public bool IsDeleted { get; set; }
 
         [NotMapped] public string MessageInput { get; set; }
         [NotMapped] public int UnreadMessages { get; set; }

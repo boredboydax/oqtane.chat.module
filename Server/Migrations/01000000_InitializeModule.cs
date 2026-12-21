@@ -25,16 +25,16 @@ namespace Mihcelle.Module.Hwavmvid.Migrations
 
             var chatuserBuilder = new ChatUserEntityBuilder(migrationBuilder, ActiveDatabase);
             chatuserBuilder.Create();
-            /*
+            
             var chatroomBuilder = new ChatRoomEntityBuilder(migrationBuilder, ActiveDatabase);
             chatroomBuilder.Create();
-
+            
             var chatconnectionBuilder = new ChatConnectionEntityBuilder(migrationBuilder, ActiveDatabase);
             chatconnectionBuilder.Create();
             
             var chatmessageBuilder = new ChatMessageEntityBuilder(migrationBuilder, ActiveDatabase);
             chatmessageBuilder.Create();
-            */
+            
         }
 
         protected override void Down(MigrationBuilder migrationBuilder)

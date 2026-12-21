@@ -14,10 +14,6 @@ namespace Mihcelle.Module.Hwavmvid.Models
         public string IpAddress { get; set; }
         public string Status { get; set; }
 
-        public string DeletedBy { get; set; }
-        public DateTime? DeletedOn { get; set; }
-        public bool IsDeleted { get; set; }
-
         [NotMapped] public virtual ChatUser User { get; set; }
 
     }

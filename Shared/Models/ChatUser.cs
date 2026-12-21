@@ -10,6 +10,8 @@ namespace Mihcelle.Module.Hwavmvid.Models
     public class ChatUser : User, IAuditable, IDeletable
     {
 
+        [Key]
+        [DatabaseGenerated(DatabaseGeneratedOption.Identity)]
         public int Id { get; set; }
         public int FrameworkUserId { get; set; }
         public int RoomId { get; set; }

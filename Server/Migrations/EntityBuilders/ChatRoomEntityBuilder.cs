@@ -13,13 +13,16 @@ namespace Mihcelle.Module.Hwavmvid.Server.Migrations.EntityBuilders
     {
         private const string _entityTableName = "ChatRoom";
         private readonly PrimaryKey<ChatRoomEntityBuilder> _primaryKey = new("PK_ChatRoom", x => x.Id);
-        private readonly ForeignKey<ChatRoomEntityBuilder> _foreignKey = new("FK_ModuleId", x => x.ModuleId, "Module", "ModuleId", ReferentialAction.Cascade);
+        private readonly ForeignKey<ChatRoomEntityBuilder> _foreignKey1 = new("FK_ModuleId", x => x.ModuleId, "Module", "ModuleId", ReferentialAction.Cascade);
+        //private readonly ForeignKey<ChatRoomEntityBuilder> _foreignKey2 = new("FK_RoomId", x => x.Id, "ChatUser", "RoomId", ReferentialAction.Cascade);
+
 
         public ChatRoomEntityBuilder(MigrationBuilder migrationBuilder, IDatabase database) : base(migrationBuilder, database)
         {
             EntityTableName = _entityTableName;
             PrimaryKey = _primaryKey;
-            ForeignKeys.Add(_foreignKey);
+            ForeignKeys.Add(_foreignKey1);
+            //ForeignKeys.Add(_foreignKey2);
         }
 
         protected override ChatRoomEntityBuilder BuildTable(ColumnsBuilder table)
